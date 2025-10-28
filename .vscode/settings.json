@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "lib.h": "c",
+        "cstdint": "c"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}
