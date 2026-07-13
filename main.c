@@ -11,7 +11,7 @@ void printBinary8(uint8_t num) {
 
 void printBinary16(uint16_t num) {
     printf("0b");
-    for (int i = 15; i >= 0; i--) {
+    for (int i = 15; i >= 0; i--)fggnf {
         printf("%d", (num >> i) & 1);
     }
     printf("\n");
